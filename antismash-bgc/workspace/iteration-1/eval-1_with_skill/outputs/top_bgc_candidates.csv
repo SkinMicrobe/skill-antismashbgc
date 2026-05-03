@@ -1,0 +1,16 @@
+rank,sample,gbk_file,bgc_type,category,length,contig_edge,score
+1,sample_B,k127_103.region001.gbk,t1pks,PKS,17000,Complete,8.7
+2,sample_B,k127_101.region001.gbk,bacteriocin,RiPP,5000,Complete,8.5
+3,sample_A,k127_001.region001.gbk,t1pks,PKS,24000,Complete,8.3
+4,sample_D,k127_301.region001.gbk,transatpks,PKS,34000,Complete,8.3
+5,sample_A,k127_001.region002.gbk,nrps,NRPS,23000,Complete,7.3
+6,sample_B,k127_101.region002.gbk,nrps-like,NRPS,43000,Complete,7.3
+7,sample_C,k127_201.region002.gbk,indole,Indole,9000,Complete,7.2
+8,sample_A,k127_003.region001.gbk,ni-siderophore,Siderophore,6000,Complete,6.4
+9,sample_D,k127_302.region001.gbk,lanthipeptide-class-i,RiPP,4800,Complete,6.0
+10,sample_A,k127_002.region001.gbk,terpene-precursor,Terpene,11500,Partial,5.6
+11,sample_C,k127_201.region001.gbk,lasso peptide,RiPP,3500,Complete,5.5
+12,sample_A,k127_004.region001.gbk,arylpolyene,Other,12000,Partial,5.2
+13,sample_C,k127_202.region001.gbk,terpene,Terpene,5800,Partial,3.3
+14,sample_B,k127_102.region001.gbk,siderophore,Siderophore,7000,Partial,2.7
+15,sample_E,k127_401.region001.gbk,hserlactone,Other,1900,Partial,2.5

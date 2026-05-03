@@ -1,0 +1,30 @@
+{
+  "expectations": [
+    {
+      "text": "生成 bgc_summary.csv 文件，包含 sample、bgc_type、category、length 等字段",
+      "passed": false,
+      "evidence": "Found 15 rows, columns: ['sample', 'contig', 'region_file', 'bgc_type', 'category', 'contig_edge', 'region_length_bp', 'original_start', 'original_end', 'antismash_version']"
+    },
+    {
+      "text": "正确识别出 5 个样本和 15 个 BGC",
+      "passed": true,
+      "evidence": "Samples: 5 (expected 5), BGCs: 15 (expected 15)"
+    },
+    {
+      "text": "统计中 t1pks 类型出现 2 次（top 类型）",
+      "passed": "False",
+      "evidence": "t1pks count: 3 (expected 2)"
+    }
+  ],
+  "summary": {
+    "passed": 1,
+    "failed": 2,
+    "total": 3,
+    "pass_rate": 0.3333333333333333
+  },
+  "timing": {
+    "total_tokens": 0,
+    "duration_ms": 158753,
+    "total_duration_seconds": 158.8
+  }
+}

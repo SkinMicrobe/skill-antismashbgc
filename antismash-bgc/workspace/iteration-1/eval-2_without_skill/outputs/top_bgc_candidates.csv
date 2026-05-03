@@ -1,0 +1,21 @@
+rank,sample,contig,region_file,bgc_type,all_types,length_bp,contig_edge,num_genes,contig_length,kind,score,score_reasons,location_start,location_end
+1,CNP002131-1111525849475974,k127_159613,k127_159613.region002.gbk,NRPS,NRPS,47167,False,38,323353,single,73.5,"complete (not on edge); type=NRPS; single-cluster region",1,47167
+2,CNP002131-1111525849475974,k127_181338,k127_181338.region001.gbk,T1PKS,T1PKS,45058,False,26,327536,single,57.0,"complete (not on edge); type=T1PKS; single-cluster region",1,45058
+3,CNP002131-1111525849475912,k127_24497,k127_24497.region001.gbk,terpene-precursor,terpene-precursor,21098,False,30,28194,single,69.0,"complete (not on edge); type=terpene-precursor; single-cluster region",1,21098
+4,CNP002131-1111525849475849,k127_19758,k127_19758.region001.gbk,terpene-precursor,terpene-precursor,21098,False,20,587240,single,60.0,"complete (not on edge); type=terpene-precursor; single-cluster region",1,21098
+5,CNP002131-1111525849475830,k127_7164,k127_7164.region001.gbk,terpene-precursor,terpene-precursor,21098,False,20,120401,single,60.0,"complete (not on edge); type=terpene-precursor; single-cluster region",1,21098
+6,CNP002131-1111525849475974,k127_159613,k127_159613.region003.gbk,terpene,terpene+T3PKS,36572,True,34,323353,neighbouring,48.0,"on contig edge (incomplete); hybrid cluster (terpene+T3PKS); neighbouring",1,36572
+7,CNP002131-1111525849475974,k127_159613,k127_159613.region001.gbk,lanthipeptide-class-v,lanthipeptide-class-v+opine-like-metallophore,31593,True,29,323353,neighbouring,52.0,"on contig edge (incomplete); hybrid cluster (lanthipeptide-class-v+opine-like-metallophore); neighbouring",1,31593
+8,CNP002131-1111525849475830,k127_7164,k127_7164.region002.gbk,RiPP-like,RiPP-like,10345,False,11,120401,single,51.0,"complete (not on edge); type=RiPP-like; single-cluster region",1,10345
+9,CNP002131-1111525849475849,k127_19758,k127_19758.region002.gbk,RiPP-like,RiPP-like,10282,False,10,587240,single,51.0,"complete (not on edge); type=RiPP-like; single-cluster region",1,10282
+10,CNP002131-1111525849475912,k127_6198,k127_6198.region001.gbk,RiPP-like,RiPP-like,10345,False,13,84096,single,54.0,"complete (not on edge); type=RiPP-like; single-cluster region",1,10345
+11,CNP002131-1111525849475974,k127_159613,k127_159613.region001.gbk,lanthipeptide-class-v,lanthipeptide-class-v,28803,True,29,323353,single,47.0,"on contig edge (incomplete); type=lanthipeptide-class-v; single-cluster region",1,28803
+12,CNP002131-1111525849475974,k127_159613,k127_159613.region001.gbk,opine-like-metallophore,opine-like-metallophore,22118,False,17,323353,single,60.0,"complete (not on edge); type=opine-like-metallophore; single-cluster region",9475,31593
+13,CNP002131-1111525849475974,k127_52646,k127_52646.region001.gbk,NRPS,NRPS+NRPS-like,42400,True,49,82565,neighbouring,53.0,"on contig edge (incomplete); hybrid cluster (NRPS+NRPS-like); neighbouring",1,42400
+14,CNP002131-1111525849475974,k127_159613,k127_159613.region003.gbk,terpene,terpene,20864,False,34,323353,single,66.0,"complete (not on edge); type=terpene; single-cluster region",1,20864
+15,CNP002131-1111525849475051,k127_13302,k127_13302.region001.gbk,NRPS-like,NRPS+NRPS-like,18739,False,48,673075,neighbouring,64.0,"complete (not on edge); hybrid cluster (NRPS+NRPS-like); neighbouring",3320,45059
+16,CNP002131-1111525849475051,k127_13302,k127_13302.region001.gbk,NRPS,NRPS,43297,False,48,673075,neighbouring,64.0,"complete (not on edge); hybrid cluster (NRPS+NRPS-like); neighbouring",1,43297
+17,CNP002131-1111525849475974,k127_52646,k127_52646.region001.gbk,NRPS-like,NRPS-like,39080,True,49,82565,single,46.0,"on contig edge (incomplete); type=NRPS-like; single-cluster region",3320,42400
+18,CNP002131-1111525849475974,k127_174950,k127_174950.region001.gbk,terpene-precursor,terpene-precursor,21008,False,19,322805,single,60.0,"complete (not on edge); type=terpene-precursor; single-cluster region",1,21008
+19,CNP002131-1111525849475051,k127_13302,k127_13302.region002.gbk,RiPP-like,RiPP-like,10282,False,11,673075,single,50.0,"complete (not on edge); type=RiPP-like; single-cluster region",1,10282
+20,CNP002131-1111525849475051,k127_13302,k127_13302.region003.gbk,terpene-precursor,terpene-precursor,21098,False,20,673075,single,60.0,"complete (not on edge); type=terpene-precursor; single-cluster region",1,21098

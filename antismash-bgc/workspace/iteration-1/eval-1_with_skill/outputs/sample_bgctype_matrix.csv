@@ -1,0 +1,6 @@
+sample,arylpolyene,bacteriocin,hserlactone,indole,lanthipeptide-class-i,lasso peptide,ni-siderophore,nrps,nrps-like,siderophore,t1pks,terpene,terpene-precursor,transatpks,total
+sample_A,1,0,0,0,0,0,1,1,0,0,1,0,1,0,5
+sample_B,0,1,0,0,0,0,0,0,1,1,1,0,0,0,4
+sample_C,0,0,0,1,0,1,0,0,0,0,0,1,0,0,3
+sample_D,0,0,0,0,1,0,0,0,0,0,0,0,0,1,2
+sample_E,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1

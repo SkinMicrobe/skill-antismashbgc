@@ -1,0 +1,104 @@
+======================================================================
+AntiSMASH BGC Analysis Statistics
+======================================================================
+
+OVERVIEW
+----------------------------------------
+  Total BGC records:           107
+  Total samples analyzed:      9
+  Complete BGCs (edge=True):   85 (79.4%)
+  Large BGCs (>10kb):           36 (33.6%)
+  Average BGCs per sample:     11.9
+
+PER-SAMPLE BGC COUNTS
+----------------------------------------
+  CNP002131-1111525849475051: 4
+  CNP002131-1111525849475064: 1
+  CNP002131-1111525849475830: 5
+  CNP002131-1111525849475849: 16
+  CNP002131-1111525849475912: 12
+  CNP002131-1111525849475974: 28
+  CNP002131-1111525849478044: 14
+  CNP002131-1111525849478105: 7
+  CNP002131-1111525849478145: 20
+
+BGC TYPE DISTRIBUTION (by product type)
+----------------------------------------
+  NRPS: 6
+  NRPS-like: 9
+  T1PKS: 4
+  T3PKS: 2
+  RiPP-like: 23
+  lanthipeptide-class-i: 2
+  lanthipeptide-class-v: 1
+  RRE-containing: 4
+  RaS-RiPP: 1
+  azole-containing-RiPP: 1
+  terpene: 6
+  terpene-precursor: 26
+  NI-siderophore: 9
+  cyclic-lactone-autoinducer: 3
+  opine-like-metallophore: 2
+  ectoine: 1
+  NRPS;NRPS-like: 5
+  lanthipeptide-class-v;opine-like-metallophore: 1
+  terpene;T3PKS: 1
+
+PRIMARY CATEGORY DISTRIBUTION
+----------------------------------------
+  RiPP: 43
+  Terpene: 32
+  NRPS: 15
+  Siderophore: 9
+  PKS: 6
+  Autoinducer: 3
+  Metallophore: 3
+  Other: 1
+  Ectoine: 1
+
+HIGH-VALUE BGC RANKING (Top 20 by composite score)
+----------------------------------------
+   1. CNP002131-1111525849475974/k127_181338.region001.gbk
+      Type: T1PKS | Cat: PKS | Length: 45,058 bp | Edge: False | Multi: 39.0x | Score: 51.9
+   2. CNP002131-1111525849475974/k127_52646.region001.gbk
+      Type: NRPS;NRPS-like | Cat: NRPS | Length: 42,400 bp | Edge: True | Multi: 494.4x | Score: 50.8
+   3. CNP002131-1111525849475974/k127_159613.region002.gbk
+      Type: NRPS | Cat: NRPS | Length: 47,167 bp | Edge: False | Multi: 14.0x | Score: 50.3
+   4. CNP002131-1111525849475051/k127_13302.region001.gbk
+      Type: NRPS;NRPS-like | Cat: NRPS | Length: 45,059 bp | Edge: False | Multi: 21.0x | Score: 49.9
+   5. CNP002131-1111525849475974/k127_159613.region003.gbk
+      Type: terpene;T3PKS | Cat: PKS | Length: 36,572 bp | Edge: True | Multi: 14.0x | Score: 48.7
+   6. CNP002131-1111525849475974/k127_187341.region001.gbk
+      Type: NRPS | Cat: NRPS | Length: 26,891 bp | Edge: True | Multi: 17.0x | Score: 46.8
+   7. CNP002131-1111525849478145/k127_10976.region001.gbk
+      Type: NRPS;NRPS-like | Cat: NRPS | Length: 22,995 bp | Edge: True | Multi: 31.0x | Score: 45.5
+   8. CNP002131-1111525849475974/k127_69792.region001.gbk
+      Type: opine-like-metallophore | Cat: Metallophore | Length: 22,101 bp | Edge: False | Multi: 20.4x | Score: 43.4
+   9. CNP002131-1111525849475849/k127_2367.region001.gbk
+      Type: NRPS;NRPS-like | Cat: NRPS | Length: 20,288 bp | Edge: True | Multi: 111.0x | Score: 42.9
+  10. CNP002131-1111525849475849/k127_19758.region001.gbk
+      Type: terpene-precursor | Cat: Terpene | Length: 21,098 bp | Edge: False | Multi: 100.0x | Score: 42.4
+  11. CNP002131-1111525849475974/k127_82885.region001.gbk
+      Type: lanthipeptide-class-i | Cat: RiPP | Length: 19,457 bp | Edge: False | Multi: 11.0x | Score: 41.4
+  12. CNP002131-1111525849475974/k127_159613.region001.gbk
+      Type: lanthipeptide-class-v;opine-like-metallophore | Cat: Metallophore | Length: 31,593 bp | Edge: True | Multi: 14.0x | Score: 40.2
+  13. CNP002131-1111525849475912/k127_24497.region001.gbk
+      Type: terpene-precursor | Cat: Terpene | Length: 21,098 bp | Edge: False | Multi: 10.0x | Score: 39.4
+  14. CNP002131-1111525849475830/k127_7164.region001.gbk
+      Type: terpene-precursor | Cat: Terpene | Length: 21,098 bp | Edge: False | Multi: 23.0x | Score: 39.4
+  15. CNP002131-1111525849475051/k127_13302.region003.gbk
+      Type: terpene-precursor | Cat: Terpene | Length: 21,098 bp | Edge: False | Multi: 0.0x | Score: 39.4
+  16. CNP002131-1111525849475974/k127_104287.region001.gbk
+      Type: cyclic-lactone-autoinducer | Cat: Autoinducer | Length: 17,156 bp | Edge: True | Multi: 13.2x | Score: 37.3
+  17. CNP002131-1111525849475974/k127_174950.region001.gbk
+      Type: terpene-precursor | Cat: Terpene | Length: 21,008 bp | Edge: False | Multi: 37.0x | Score: 36.9
+  18. CNP002131-1111525849475974/k127_140698.region001.gbk
+      Type: terpene-precursor | Cat: Terpene | Length: 15,342 bp | Edge: True | Multi: 13.0x | Score: 35.3
+  19. CNP002131-1111525849475974/k127_88456.region001.gbk
+      Type: NI-siderophore | Cat: Siderophore | Length: 19,290 bp | Edge: True | Multi: 13.0x | Score: 34.9
+  20. CNP002131-1111525849475974/k127_94173.region001.gbk
+      Type: NI-siderophore | Cat: Siderophore | Length: 16,874 bp | Edge: True | Multi: 12.9x | Score: 33.7
+
+======================================================================
+Generated by antiSMASH BGC Analysis Pipeline
+======================================================================

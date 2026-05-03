@@ -1,0 +1,132 @@
+================================================================================
+                    antiSMASH BGC Analysis Summary Report
+================================================================================
+Data source : /home/com4/.claude/skills/antismash-bgc/test_data
+antiSMASH version : 8.0.4
+Analysis date    : 2026-04-30
+================================================================================
+
+1. OVERALL STATISTICS
+================================================================================
+  Total BGCs          : 15
+  Total Samples       : 5  (sample_A, sample_B, sample_C, sample_D, sample_E)
+  Total Contigs       : 11 (k127_001, k127_002, k127_003, k127_004, k127_101,
+                           k127_102, k127_103, k127_201, k127_202, k127_301,
+                           k127_302, k127_401)
+  Total BGC length    : 196,500 bp
+  Avg BGC length      : 13,100 bp
+  Contig-edge BGCs    : 5 of 15 (33.3%)
+  Unique BGC types    : 13
+
+================================================================================
+
+2. BGC TYPE DISTRIBUTION (by product / product type)
+================================================================================
+  Rank | BGC Type            | Count | % of Total | Category
+  -----|---------------------|-------|------------|----------------
+   1   | t1pks               |   3   |   20.0%    | PKS
+   2   | terpene             |   1   |    6.7%    | Terpene
+  2   | terpene-precursor    |   1   |    6.7%    | Terpene
+   2   | ni-siderophore      |   1   |    6.7%    | Siderophore
+   2   | arylpolyene         |   1   |    6.7%    | Other
+   2   | nrps-like           |   1   |    6.7%    | NRPS
+   2   | bacteriocin         |   1   |    6.7%    | RIPP
+   2   | siderophore         |   1   |    6.7%    | Siderophore
+   2   | lasso peptide       |   1   |    6.7%    | RIPP
+   2   | indole              |   1   |    6.7%    | Indole
+   2   | transatpks          |   1   |    6.7%    | PKS
+   2   | lanthipeptide-class-i|   1   |    6.7%    | RIPP
+   2   | hserlactone          |   1   |    6.7%    | Other
+  -----|---------------------|-------|------------|----------------
+       | TOTAL               |  15   |  100.0%
+
+  NOTE: "t1pks" is the most abundant BGC type (3 instances).
+        All other 12 types appear exactly once.
+
+================================================================================
+
+3. BGC TYPE DISTRIBUTION (by category / broader grouping)
+================================================================================
+  Category     | Count | % of Total | Types
+  -------------|-------|------------|----------------------------------
+  PKS          |   4   |   26.7%    | t1pks (x3), transatpks (x1)
+  RIPP         |   3   |   20.0%    | bacteriocin, lasso peptide,
+               |       |            | lanthipeptide-class-i
+  Siderophore  |   2   |   13.3%    | ni-siderophore, siderophore
+  Terpene      |   2   |   13.3%    | terpene, terpene-precursor
+  Other        |   2   |   13.3%    | arylpolyene, hserlactone
+  NRPS         |   1   |    6.7%    | nrps-like
+  Indole       |   1   |    6.7%    | indole
+  -------------|-------|------------|----------------------------------
+  TOTAL        |  15   |  100.0%
+
+  NOTE: The PKS category (polyketide synthases) is the most abundant
+        group, followed by RIPP (ribosomally synthesized and
+        post-translationally modified peptide) products.
+
+================================================================================
+
+4. SAMPLE-LEVEL BREAKDOWN
+================================================================================
+  Sample    | # BGCs | Contigs                            | BGC Types
+  ----------|--------|------------------------------------|----------------------------------
+  sample_A  |    5   | k127_001(x2), k127_002, k127_003, | t1pks(2), terpene-precursor,
+            |        | k127_004                           | ni-siderophore, arylpolyene
+  sample_B  |    4   | k127_101(x2), k127_102, k127_103  | nrps-like, bacteriocin,
+            |        |                                    | siderophore, t1pks
+  sample_C  |    3   | k127_201(x2), k127_202            | lasso peptide, indole, terpene
+  sample_D  |    2   | k127_301, k127_302                | transatpks, lanthipeptide-class-i
+  sample_E  |    1   | k127_401                          | hserlactone
+  ----------|--------|------------------------------------|----------------------------------
+  TOTAL     |   15   | 11 unique contigs                 | 13 unique BGC types
+
+================================================================================
+
+5. CONTIG-EDGE ANALYSIS
+================================================================================
+  Contig-edge BGCs are those located near the edge of a contig, which may
+  result in incomplete detection (truncated cluster boundaries).
+
+  On contig edge (True)  : 5 BGCs
+    - sample_A / k127_002 / region001  : terpene-precursor
+    - sample_A / k127_004 / region001  : arylpolyene
+    - sample_B / k127_102 / region001  : siderophore
+    - sample_C / k127_202 / region001  : terpene
+    - sample_E / k127_401 / region001  : hserlactone
+
+  NOT on contig edge (False) : 10 BGCs
+    - sample_A / k127_001 / region001  : t1pks
+    - sample_A / k127_001 / region002  : t1pks
+    - sample_A / k127_003 / region001  : ni-siderophore
+    - sample_B / k127_101 / region001  : nrps-like
+    - sample_B / k127_101 / region002  : bacteriocin
+    - sample_B / k127_103 / region001  : t1pks
+    - sample_C / k127_201 / region001  : lasso peptide
+    - sample_C / k127_201 / region002  : indole
+    - sample_D / k127_301 / region001  : transatpks
+    - sample_D / k127_302 / region001  : lanthipeptide-class-i
+
+================================================================================
+
+6. BGC SIZE STATISTICS
+================================================================================
+  Longest BGC  : 43,000 bp  (sample_B / k127_101 / region001 / nrps-like)
+  Shortest BGC :  1,900 bp  (sample_E / k127_401 / region001 / hserlactone)
+  Median size  :  7,000 bp  (siderophore, sample_B)
+  Mean size    : 13,100 bp
+
+  BGCs > 20 kb : 4
+    - nrps-like        (43,000 bp)
+    - t1pks            (24,000 bp)
+    - t1pks            (24,000 bp) -- same size, different region
+    - transatpks       (34,000 bp)
+
+  BGCs 10-20 kb : 2
+    - t1pks            (17,000 bp)
+    - arylpolyene      (12,000 bp)
+
+  BGCs < 10 kb : 9
+
+================================================================================
+                              END OF REPORT
+================================================================================

@@ -1,0 +1,79 @@
+LOCUS       k127_401             1900 bp    DNA              UNK 01-JAN-1980
+DEFINITION  k127_401 flag=0 multi=20.9997 len=673075.
+ACCESSION   k127_401
+VERSION     k127_401
+KEYWORDS    .
+SOURCE      .
+  ORGANISM  .
+            .
+COMMENT     ##antiSMASH-Data-START##
+            Version     :: 8.0.4
+            Run date    :: 2025-10-15 01:46:03
+            NOTE :: This is a single region extracted from a larger record!
+            Orig. start :: 100
+            Orig. end   :: 2000
+            ##antiSMASH-Data-END##
+FEATURES             Location/Qualifiers
+     region          1..1900
+                     /candidate_cluster_numbers="1"
+                     /contig_edge="True"
+                     /product="hserlactone"
+                     /region_number="1"
+                     /tool="antismash"
+     protocluster    1..1900
+                     /aStool="rule-based-clusters"
+                     /category="other"
+                     /contig_edge="True"
+                     /core_location="[475:950](+)"
+                     /cutoff="20000"
+                     /detection_rule="cds(Something)"
+                     /neighbourhood="20000"
+                     /product="hserlactone"
+                     /protocluster_number="1"
+                     /tool="antismash"
+     CDS             889..1143
+                     /locus_tag="ctg1_1"
+                     /transl_table=11
+                     /translation="MTLLGHIAASEEGAGANNNDMNVKIGMPTDATKIAGVSGLRRSYPCRCDVATRCETPHQIVGTAMITDDRHSKIAGLGGYARFI"
+     CDS             1605..2231
+                     /locus_tag="ctg1_2"
+                     /transl_table=11
+                     /translation="MKTVVLIGGGYGLGQIRLAYLHAAGFTPTVNVVTDVADFADFADFADFADFADFADFADF"
+     CDS             2500..3200
+                     /locus_tag="ctg1_3"
+                     /transl_table=11
+                     /translation="MHGWTLTDAVVVVGHSQVEVATRALIEAGVKTVISVNDRTVEITPVTVEIPVPVTVPEPEPEP"
+ORIGIN
+        1 ccgtacataagttcttcgtcgttccctctctaaaggctgctgcggcgcatgcgccctgaa
+       61 tttccgacattaggcgctacccggtgagacctcgccagtagacctaaccttcctataatg
+      121 ctgacgttcgccctcccgaattcaggtcccgtggttccccggaacccgaatggctcacca
+      181 tcatttactgccctttttggcgtgacgggtgacgcacaggacagacctcatatccaccgc
+      241 aggcgtgtgcaggaccaaaaaccacccatcaagtaccttgaagctctaacccattaggaa
+      301 tgattcccgaattctgtctgcagggaattctcaagagcctagacgggtaggactgggcct
+      361 gccgtaagataactaccgagtcccgtcgaaaaggcgacgccacggcattgacaatgacgt
+      421 tcacagaacagtcgaattacccagatttaaacgaacgccttaatatctttccaaactctt
+      481 cggtggccatagttttaaaacgcttgctccagcattcttctcacacttaaaacatcctcg
+      541 gggctccctggatttcagtgtatcgtattgcgctctcggctatatcagtataggcaccaa
+      601 tttgtaagcggccgttgaacggtcgccgggccgagggacggcagactggcttgagacagc
+      661 aacgcgttgctgatagttcatcgaattccgaatggtcttttatcatagggtcgttaccat
+      721 gtagtgcttagaaatacgggaacgaatgttgtgggcgccggcttaaaattacgacaacgg
+      781 atccaactaaggcttatagccccgtgcaagagttgtagtgatgatggtgagagttcatcg
+      841 ttaaatgtacgcggagaggcagcttgtaactgggattaagagctcgtgcctacgattcag
+      901 ggggaggtacggtagacgatcagttgctaacccctatggtaatccgaggttcggcaacag
+      961 cgtttaagtgaaaggggggtctaacttacaggccgctacagaaacatagttagagggtgt
+     1021 tactgattgtcaggagggttgcggtgagggggtgaaggactgccgtccaggtccacgaaa
+     1081 cttggattaacgaacaccacgtacaagacggtcggacgattacatgccgaggtcggccga
+     1141 caagcacgtctaccaccacctcgactgagctggagctcgggaatagttagaactccgtgc
+     1201 tcggtcacttactctagtaaacgaatgaggccggttctgcaacctcccgtttaaaaacag
+     1261 gcgacgatatccccacccgaacatgatgactcgagagcaagacaagcgtccactagcagc
+     1321 caagccgcaatcggaagcgacagcgttgccgtcaacaggtgagtgtacgaactccagata
+     1381 tggggccgagcgcaggatatcttaacatagttggtagaataatcgggaggccaggttggt
+     1441 gatacgtggaaagtaaccgggagttcggcctgtgtaggtcgtgtttagaagcagccattg
+     1501 ggagtagttgggggtgttctgataagtcccaaaaagtagaagactcggcgcccaaaaaca
+     1561 ctactagatgagataatccacggatgttcaatgcaacccattatacagcctatcgccccg
+     1621 tatttacaagtgtgcgtccgcctctgactagttgcccaggatgtccacggtggtcatggt
+     1681 tcaaccaaagacgcaagcatacggggacagagtggtgattataattgtttgggatggatc
+     1741 tagcagtagctccctaagtctataaacagcttaccaggtgagtttagccaaaacctattt
+     1801 gcgccgttgtttacctgtgagggaaactagaagtacatatttgtttgttagatatacact
+     1861 gagggactcctctgtctgtcagtcgtgatttcacccagtt
+//

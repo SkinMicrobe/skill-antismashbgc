@@ -1,0 +1,32 @@
+{
+  "skill_name": "antismash-bgc",
+  "evals": [
+    {
+      "id": 0,
+      "eval_name": "full_pipeline_real_data",
+      "prompt": "我对10个细菌样本运行了antiSMASH，结果保存在 /mnt/cephfs/s2z2/SProject/02-meta/13-metabolism/claude/data/3-antismash 目录下。每个样本有一个文件夹，里面有 .region*.gbk 文件（还有一些 final.contigs.gbk 不需要管）。请帮我分析这些 BGC 结果：解析所有 region 文件，生成 BGC 汇总表，统计不同类型的分布，找出最值得关注的高价值基因簇，最后画柱状图和热图。",
+      "expected_output": "解析出所有 .region*.gbk 文件（跳过 final.contigs.gbk），生成 bgc_summary.csv、统计报告、top_bgc_candidates.csv，以及 bgc_type_distribution 和 bgc_heatmap 的 png/pdf 图。",
+      "files": [
+        "/mnt/cephfs/s2z2/SProject/02-meta/13-metabolism/claude/data/3-antismash"
+      ]
+    },
+    {
+      "id": 1,
+      "eval_name": "basic_parsing_and_summary",
+      "prompt": "我在 /home/com4/.claude/skills/antismash-bgc/test_data 这个路径有 antiSMASH 的测试数据。请帮我解析这些 .region*.gbk 文件，输出一个完整的 BGC 汇总表，然后告诉我总共有多少个 BGC、多少个样本、哪些类型最多。",
+      "expected_output": "输出 bgc_summary.csv，统计：总BGC数、样本数、各类型数量。",
+      "files": [
+        "/home/com4/.claude/skills/antismash-bgc/test_data"
+      ]
+    },
+    {
+      "id": 2,
+      "eval_name": "high_value_recommendation",
+      "prompt": "用 /mnt/cephfs/s2z2/SProject/02-meta/13-metabolism/claude/data/3-antismash 里的 antiSMASH 结果，帮我找出最值得优先研究的 20 个 BGC。我需要知道每个 BGC 来自哪个样本、类型是什么、长度、是否在 contig 边缘、以及一个综合评分。最后把结果保存成 CSV。",
+      "expected_output": "输出 top 20 BGC 候选列表，包含 sample、bgc_type、length、contig_edge、score 字段，保存为 CSV。",
+      "files": [
+        "/mnt/cephfs/s2z2/SProject/02-meta/13-metabolism/claude/data/3-antismash"
+      ]
+    }
+  ]
+}

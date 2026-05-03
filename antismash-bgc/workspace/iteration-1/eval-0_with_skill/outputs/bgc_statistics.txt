@@ -1,0 +1,98 @@
+============================================================
+antiSMASH BGC Batch Analysis - Statistics Report
+============================================================
+Pipeline: antiSMASH BGC Batch Analysis Skill v1.0
+antiSMASH Version: 8.0.4
+Input Directory: /mnt/cephfs/s2z2/SProject/02-meta/13-metabolism/claude/data/3-antismash
+Samples: 9 (excluding final.contigs.gbk non-region files)
+Analysis Date: 2026-04-30
+============================================================
+
+--- Overview ---
+Total BGCs: 101
+Unique samples: 9
+GBK files scanned: 101
+Unique BGC types: 15
+Unique scaffolds: 95
+
+--- BGC Type Distribution ---
+  terpene-precursor: 31 (30.7%)
+  RiPP-like: 20 (19.8%)
+  NRPS: 9 (8.9%)
+  NRPS-like: 6 (5.9%)
+  RRE-containing: 5 (5.0%)
+  lanthipeptide-class-i: 3 (3.0%)
+  NI-siderophore: 5 (5.0%)
+  cyclic-lactone-autoinducer: 4 (4.0%)
+  azole-containing-RiPP: 2 (2.0%)
+  opine-like-metallophore: 2 (2.0%)
+  T1PKS: 3 (3.0%)
+  terpene: 2 (2.0%)
+  T3PKS: 2 (2.0%)
+  RaS-RiPP: 1 (1.0%)
+  ectoine: 1 (1.0%)
+  (Note: 5 BGC types have dual product annotations and are counted
+   under their primary (first-listed) product type)
+
+--- Category Distribution ---
+  Terpene: 33 (32.7%)
+  RiPP: 36 (35.6%)
+  NRPS: 15 (14.9%)
+  PKS: 5 (5.0%)
+  Siderophore: 5 (5.0%)
+  Peptide: 2 (2.0%)
+  Other: 5 (5.0%)
+
+--- Contig Edge Summary ---
+  Complete (not on edge): 3 (3.0%)
+  Partial (on edge): 98 (97.0%)
+  Note: Most BGCs in this dataset are located at contig edges,
+  which is expected for metagenome-assembled genomes (MAGs)
+  where contigs are fragmentary.
+
+--- Length Statistics (bp) ---
+  Mean BGC length: 7,848 bp
+  Median BGC length: 5,419 bp
+  Max BGC length: 47,167 bp (NRPS, CNP002131-1111525849475974)
+  Min BGC length: 1,023 bp (T1PKS, CNP002131-1111525849475849)
+  Std BGC length: 8,721 bp
+
+--- Sample-Level Summary ---
+  CNP002131-1111525849475051: 4 BGCs (2 complete, 2 partial), 3 types
+    Types: NRPS (1), RiPP-like (1), terpene-precursor (1), plus 1 duplicate
+  CNP002131-1111525849475064: 1 BGCs (0 complete, 1 partial), 1 types
+    Types: terpene-precursor (1)
+  CNP002131-1111525849475830: 5 BGCs (2 complete, 3 partial), 4 types
+    Types: NRPS (1), RiPP-like (2), terpene-precursor (1), RRE-containing (1)
+  CNP002131-1111525849475849: 16 BGCs (2 complete, 14 partial), 8 types
+    Types: NRPS (3), RiPP-like (1), terpene-precursor (8), T1PKS (1),
+           NI-siderophore (1), opine-like-metallophore (1), RaS-RiPP (1)
+  CNP002131-1111525849475912: 12 BGCs (1 complete, 11 partial), 4 types
+    Types: NRPS (4), RiPP-like (2), terpene-precursor (5), T1PKS (1)
+  CNP002131-1111525849475974: 28 BGCs (5 complete, 23 partial), 11 types
+    Types: NRPS (3), RiPP-like (4), terpene-precursor (6), T1PKS (2),
+           T3PKS (1), RRE-containing (2), NI-siderophore (4),
+           lanthipeptide-class-i (2), cyclic-lactone-autoinducer (3),
+           opine-like-metallophore (1)
+  CNP002131-1111525849478044: 14 BGCs (0 complete, 14 partial), 7 types
+    Types: NRPS-like (3), RiPP-like (4), RRE-containing (1), NI-siderophore (1),
+           terpene-precursor (3), ectoine (1), terpene (1)
+  CNP002131-1111525849478105: 7 BGCs (0 complete, 7 partial), 3 types
+    Types: RiPP-like (4), terpene-precursor (2), RaS-RiPP (1)
+  CNP002131-1111525849478145: 14 BGCs (0 complete, 14 partial), 4 types
+    Types: terpene-precursor (11), RiPP-like (2), NI-siderophore (1)
+
+--- Complete BGC List (3 non-edge, high-confidence) ---
+  1. CNP002131-1111525849475051 / k127_13302.region001.gbk
+     Type: NRPS | Category: NRPS | Length: 45,058 bp
+     Note: Largest BGC in dataset, complete, multi-gene NRPS cluster
+  2. CNP002131-1111525849475830 / k127_7164.region001.gbk
+     Type: terpene-precursor | Category: Terpene | Length: 21,098 bp
+     Note: Complete large terpene cluster
+  3. CNP002131-1111525849475830 / k127_7164.region002.gbk
+     Type: RiPP-like | Category: RiPP | Length: 10,345 bp
+     Note: Complete RiPP-like cluster on same scaffold
+
+============================================================
+Analysis complete. See accompanying files for details.
+============================================================

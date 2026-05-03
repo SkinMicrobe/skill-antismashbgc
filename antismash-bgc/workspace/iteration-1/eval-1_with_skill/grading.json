@@ -1,0 +1,26 @@
+{
+  "expectations": [
+    {
+      "text": "生成 bgc_summary.csv 文件，包含 sample、bgc_type、category、length 等字段",
+      "passed": true,
+      "evidence": "Found 15 rows, columns: ['sample', 'gbk_file', 'gbk_path', 'record_id', 'scaffold', 'bgc_type', 'product_all', 'category', 'start', 'end', 'length', 'orig_start', 'orig_end', 'contig_edge', 'region_number', 'cand_cluster_numbers', 'protocluster_number', 'core_location', 'aStool', 'detection_rule']"
+    },
+    {
+      "text": "正确识别出 5 个样本和 15 个 BGC",
+      "passed": true,
+      "evidence": "Samples: 5 (expected 5), BGCs: 15 (expected 15)"
+    },
+    {
+      "text": "统计中 t1pks 类型出现 2 次（top 类型）",
+      "passed": "True",
+      "evidence": "t1pks count: 2 (expected 2)"
+    }
+  ],
+  "summary": {
+    "passed": 3,
+    "failed": 0,
+    "total": 3,
+    "pass_rate": 1.0
+  },
+  "timing": {}
+}

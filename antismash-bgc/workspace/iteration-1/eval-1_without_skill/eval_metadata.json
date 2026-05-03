@@ -1,0 +1,22 @@
+{
+  "eval_id": 1,
+  "eval_name": "basic_parsing_and_summary",
+  "prompt": "我在 /home/com4/.claude/skills/antismash-bgc/test_data 这个路径有 antiSMASH 的测试数据。请帮我解析这些 .region*.gbk 文件，输出一个完整的 BGC 汇总表，然后告诉我总共有多少个 BGC、多少个样本、哪些类型最多。",
+  "assertions": [
+    {
+      "text": "生成 bgc_summary.csv 文件，包含 sample、bgc_type、category、length 等字段",
+      "passed": null,
+      "evidence": ""
+    },
+    {
+      "text": "正确识别出 5 个样本和 15 个 BGC",
+      "passed": null,
+      "evidence": ""
+    },
+    {
+      "text": "统计中 t1pks 类型出现 2 次（top 类型）",
+      "passed": null,
+      "evidence": ""
+    }
+  ]
+}

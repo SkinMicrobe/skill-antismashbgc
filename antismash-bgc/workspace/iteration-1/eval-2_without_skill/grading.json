@@ -1,0 +1,31 @@
+{
+  "expectations": [
+    {
+      "text": "输出 top_bgc_candidates.csv，包含 sample、bgc_type、length、contig_edge、score 字段",
+      "passed": false,
+      "evidence": "Found 24 rows, columns: ['rank', 'sample', 'contig', 'region_file', 'bgc_type', 'all_types', 'length_bp', 'contig_edge', 'num_genes', 'contig_length', 'kind', 'score', 'score_reasons', 'location_start', 'location_end']"
+    },
+    {
+      "text": "列表包含至少 15 条记录（目标 20 条）",
+      "passed": true,
+      "evidence": "Records: 24 (expected >= 15)"
+    },
+    {
+      "text": "列表按 score 降序排列",
+      "passed": false,
+      "evidence": "Scores: [72.5, 71.4, 69.1, 69.1, 67.4]... (first 5), is_sorted: False"
+    },
+    {
+      "text": "非 contig_edge 的 BGC 得分高于 contig_edge 的同类型 BGC",
+      "passed": true,
+      "evidence": "Max non-edge score: 72.500, Max edge score: 67.400"
+    }
+  ],
+  "summary": {
+    "passed": 2,
+    "failed": 2,
+    "total": 4,
+    "pass_rate": 0.5
+  },
+  "timing": {}
+}

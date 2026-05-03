@@ -1,0 +1,27 @@
+{
+  "eval_id": 2,
+  "eval_name": "high_value_recommendation",
+  "prompt": "用 /mnt/cephfs/s2z2/SProject/02-meta/13-metabolism/claude/data/3-antismash 里的 antiSMASH 结果，帮我找出最值得优先研究的 20 个 BGC。我需要知道每个 BGC 来自哪个样本、类型是什么、长度、是否在 contig 边缘、以及一个综合评分。最后把结果保存成 CSV。",
+  "assertions": [
+    {
+      "text": "输出 top_bgc_candidates.csv，包含 sample、bgc_type、length、contig_edge、score 字段",
+      "passed": null,
+      "evidence": ""
+    },
+    {
+      "text": "列表包含至少 15 条记录（目标 20 条）",
+      "passed": null,
+      "evidence": ""
+    },
+    {
+      "text": "列表按 score 降序排列",
+      "passed": null,
+      "evidence": ""
+    },
+    {
+      "text": "非 contig_edge 的 BGC 得分高于 contig_edge 的同类型 BGC",
+      "passed": null,
+      "evidence": ""
+    }
+  ]
+}

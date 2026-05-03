@@ -1,0 +1,142 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1300 680" font-family="DejaVu Sans,Arial,sans-serif">
+  <defs>
+    <style>
+      .title { font-size: 18px; font-weight: bold; fill: #1a1a1a; }
+      .axis-label { font-size: 12px; fill: #555; }
+      .tick-label { font-size: 10px; fill: #444; }
+      .legend-item { font-size: 10px; fill: #333; }
+      .total-label { font-size: 9px; fill: #555; text-anchor: middle; }
+    </style>
+  </defs>
+  <rect width="1300" height="680" fill="#fafafa"/>
+
+  <!-- Title -->
+  <text x="650" y="35" text-anchor="middle" class="title">BGC Category Stacked Bar Chart by Sample</text>
+
+  <!-- Y axis title -->
+  <text x="22" y="360" text-anchor="middle" transform="rotate(-90,22,360)" class="axis-label" font-size="14">Number of BGC Regions</text>
+  <!-- X axis title -->
+  <text x="680" y="640" text-anchor="middle" class="axis-label" font-size="14">Sample</text>
+
+  <!-- Grid lines (horizontal) -->
+  <!-- Max total = 27, plot_h = 420 (y=80 to y=500) -->
+  <!-- Each BGC = 420/27 = 15.56 px per count -->
+  <line x1="200" y1="80" x2="1180" y2="80" stroke="#e8e8e8" stroke-width="0.8"/>
+  <line x1="200" y1="156" x2="1180" y2="156" stroke="#e8e8e8" stroke-width="0.8"/>
+  <line x1="200" y1="232" x2="1180" y2="232" stroke="#e8e8e8" stroke-width="0.8"/>
+  <line x1="200" y1="308" x2="1180" y2="308" stroke="#e8e8e8" stroke-width="0.8"/>
+  <line x1="200" y1="384" x2="1180" y2="384" stroke="#e8e8e8" stroke-width="0.8"/>
+  <line x1="200" y1="460" x2="1180" y2="460" stroke="#e8e8e8" stroke-width="0.8"/>
+
+  <!-- Y axis tick labels -->
+  <text x="192" y="84" text-anchor="end" class="tick-label">30</text>
+  <text x="192" y="160" text-anchor="end" class="tick-label">25</text>
+  <text x="192" y="236" text-anchor="end" class="tick-label">20</text>
+  <text x="192" y="312" text-anchor="end" class="tick-label">15</text>
+  <text x="192" y="388" text-anchor="end" class="tick-label">10</text>
+  <text x="192" y="464" text-anchor="end" class="tick-label">5</text>
+  <text x="192" y="500" text-anchor="end" class="tick-label">0</text>
+
+  <!-- STACKED BARS -->
+  <!-- 9 bars, each 90px wide, 15px gap -->
+  <!-- Bar positions: i*105 starting at 200 -->
+  <!-- Categories: RiPP, Terpene, NRPS, Siderophore, PKS, Autoinducer, Metallophore, Ectoine, Other -->
+  <!-- Scale: 15.56px per BGC -->
+
+  <!-- BAR 0: 5051 (total=4: RiPP=1, Terpene=2, NRPS=1) -->
+  <rect x="200" y="484" width="90" height="16" fill="#2A9D8F" rx="1"/>
+  <rect x="200" y="468" width="90" height="16" fill="#457B9D" rx="0"/>
+  <rect x="200" y="452" width="90" height="16" fill="#457B9D" rx="0"/>
+  <rect x="200" y="436" width="90" height="16" fill="#E63946" rx="0"/>
+  <text x="245" y="507" class="total-label">4</text>
+
+  <!-- BAR 1: 5064 (total=1: Terpene=1) -->
+  <rect x="305" y="484" width="90" height="16" fill="#457B9D" rx="1"/>
+  <text x="350" y="507" class="total-label">1</text>
+
+  <!-- BAR 2: 5830 (total=5: RiPP=2, Terpene=2, NRPS=1) -->
+  <rect x="410" y="484" width="90" height="31" fill="#2A9D8F" rx="1"/>
+  <rect x="410" y="453" width="90" height="31" fill="#457B9D" rx="0"/>
+  <rect x="410" y="422" width="90" height="16" fill="#E63946" rx="0"/>
+  <text x="455" y="507" class="total-label">5</text>
+
+  <!-- BAR 3: 5849 (total=13: RiPP=2, Terpene=4, NRPS=2, Siderophore=2, PKS=2, Metallophore=1) -->
+  <rect x="515" y="484" width="90" height="31" fill="#2A9D8F" rx="1"/>
+  <rect x="515" y="453" width="90" height="62" fill="#457B9D" rx="0"/>
+  <rect x="515" y="391" width="90" height="31" fill="#E63946" rx="0"/>
+  <rect x="515" y="360" width="90" height="31" fill="#9B5DE5" rx="0"/>
+  <rect x="515" y="329" width="90" height="31" fill="#F4A261" rx="0"/>
+  <rect x="515" y="314" width="90" height="15" fill="#8338EC" rx="0"/>
+  <text x="560" y="507" class="total-label">13</text>
+
+  <!-- BAR 4: 5912 (total=10: RiPP=2, Terpene=3, NRPS=4, PKS=1) -->
+  <rect x="620" y="484" width="90" height="31" fill="#2A9D8F" rx="1"/>
+  <rect x="620" y="453" width="90" height="47" fill="#457B9D" rx="0"/>
+  <rect x="620" y="406" width="90" height="62" fill="#E63946" rx="0"/>
+  <rect x="620" y="375" width="90" height="16" fill="#F4A261" rx="0"/>
+  <text x="665" y="507" class="total-label">10</text>
+
+  <!-- BAR 5: 5974 (total=27: Autoinducer=3, RiPP=7, Terpene=5, NRPS=3, Siderophore=4, PKS=3, Metallophore=2) -->
+  <rect x="725" y="484" width="90" height="47" fill="#2A9D8F" rx="1"/>
+  <rect x="725" y="437" width="90" height="78" fill="#457B9D" rx="0"/>
+  <rect x="725" y="390" width="90" height="47" fill="#E63946" rx="0"/>
+  <rect x="725" y="343" width="90" height="62" fill="#9B5DE5" rx="0"/>
+  <rect x="725" y="312" width="90" height="47" fill="#F4A261" rx="0"/>
+  <rect x="725" y="265" width="90" height="47" fill="#F72585" rx="0"/>
+  <rect x="725" y="250" width="90" height="15" fill="#8338EC" rx="0"/>
+  <text x="770" y="507" class="total-label">27</text>
+
+  <!-- BAR 6: 8044 (total=14: RiPP=7, Terpene=4, NRPS=1, Siderophore=1, Ectoine=1) -->
+  <rect x="830" y="484" width="90" height="109" fill="#2A9D8F" rx="1"/>
+  <rect x="830" y="437" width="90" height="62" fill="#457B9D" rx="0"/>
+  <rect x="830" y="406" width="90" height="16" fill="#E63946" rx="0"/>
+  <rect x="830" y="390" width="90" height="16" fill="#9B5DE5" rx="0"/>
+  <rect x="830" y="374" width="90" height="16" fill="#B5179E" rx="0"/>
+  <text x="875" y="507" class="total-label">14</text>
+
+  <!-- BAR 7: 8105 (total=8: RiPP=6, Terpene=2) -->
+  <rect x="935" y="484" width="90" height="94" fill="#2A9D8F" rx="1"/>
+  <rect x="935" y="406" width="90" height="31" fill="#457B9D" rx="0"/>
+  <text x="980" y="507" class="total-label">8</text>
+
+  <!-- BAR 8: 8145 (total=25: RiPP=5, Terpene=9, NRPS=1, Siderophore=2, PKS=1) -->
+  <rect x="1040" y="484" width="90" height="78" fill="#2A9D8F" rx="1"/>
+  <rect x="1040" y="406" width="90" height="140" fill="#457B9D" rx="0"/>
+  <rect x="1040" y="374" width="90" height="16" fill="#E63946" rx="0"/>
+  <rect x="1040" y="358" width="90" height="31" fill="#9B5DE5" rx="0"/>
+  <rect x="1040" y="327" width="90" height="16" fill="#F4A261" rx="0"/>
+  <text x="1085" y="507" class="total-label">25</text>
+
+  <!-- X axis tick labels -->
+  <text x="245" y="524" text-anchor="middle" class="tick-label" transform="rotate(-45,245,524)">5051</text>
+  <text x="350" y="524" text-anchor="middle" class="tick-label" transform="rotate(-45,350,524)">5064</text>
+  <text x="455" y="524" text-anchor="middle" class="tick-label" transform="rotate(-45,455,524)">5830</text>
+  <text x="560" y="524" text-anchor="middle" class="tick-label" transform="rotate(-45,560,524)">5849</text>
+  <text x="665" y="524" text-anchor="middle" class="tick-label" transform="rotate(-45,665,524)">5912</text>
+  <text x="770" y="524" text-anchor="middle" class="tick-label" transform="rotate(-45,770,524)">5974</text>
+  <text x="875" y="524" text-anchor="middle" class="tick-label" transform="rotate(-45,875,524)">8044</text>
+  <text x="980" y="524" text-anchor="middle" class="tick-label" transform="rotate(-45,980,524)">8105</text>
+  <text x="1085" y="524" text-anchor="middle" class="tick-label" transform="rotate(-45,1085,524)">8145</text>
+
+  <!-- Legend -->
+  <rect x="200" y="552" width="14" height="14" rx="2" fill="#2A9D8F"/>
+  <text x="218" y="563" class="legend-item">RiPP</text>
+  <rect x="260" y="552" width="14" height="14" rx="2" fill="#457B9D"/>
+  <text x="278" y="563" class="legend-item">Terpene</text>
+  <rect x="335" y="552" width="14" height="14" rx="2" fill="#E63946"/>
+  <text x="353" y="563" class="legend-item">NRPS</text>
+  <rect x="400" y="552" width="14" height="14" rx="2" fill="#9B5DE5"/>
+  <text x="418" y="563" class="legend-item">Siderophore</text>
+  <rect x="485" y="552" width="14" height="14" rx="2" fill="#F4A261"/>
+  <text x="503" y="563" class="legend-item">PKS</text>
+  <rect x="545" y="552" width="14" height="14" rx="2" fill="#F72585"/>
+  <text x="563" y="563" class="legend-item">Autoinducer</text>
+  <rect x="635" y="552" width="14" height="14" rx="2" fill="#8338EC"/>
+  <text x="653" y="563" class="legend-item">Metallophore</text>
+  <rect x="725" y="552" width="14" height="14" rx="2" fill="#B5179E"/>
+  <text x="743" y="563" class="legend-item">Ectoine</text>
+
+  <!-- Axes -->
+  <line x1="200" y1="80" x2="200" y2="500" stroke="#555" stroke-width="1.5"/>
+  <line x1="200" y1="500" x2="1130" y2="500" stroke="#555" stroke-width="1.5"/>
+</svg>

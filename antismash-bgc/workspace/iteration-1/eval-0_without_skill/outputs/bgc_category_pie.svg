@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 550" font-family="DejaVu Sans,Arial,sans-serif">
+  <defs>
+    <style>
+      .title { font-size: 18px; font-weight: bold; fill: #1a1a1a; }
+      .legend-item { font-size: 12px; fill: #333; }
+      .center-text { font-size: 15px; font-weight: bold; fill: #333; }
+    </style>
+  </defs>
+  <rect width="900" height="550" fill="#fafafa"/>
+
+  <!-- Title -->
+  <text x="450" y="35" text-anchor="middle" class="title">BGC Category Distribution (Donut Chart)</text>
+
+  <!-- Donut chart: center (280, 280), outer_r=200, inner_r=115 -->
+  <!-- Data (107 total, threshold=3.21): RiPP=23, Terpene=26, NRPS=13, Siderophore=9, PKS=8, Autoinducer=3, Metallophore=3, Other=2 -->
+  <!-- Other=2 covers Ectoine(1)+Other(1) -->
+
+  <!-- Arc math: start from top (-90 deg), clockwise -->
+  <!-- RiPP: 23/107 = 21.5%, 77.4 deg: -90 to -12.6 -->
+  <path d="M 280 80 A 200 200 0 0 1 380.4 119.0 L 357.8 165.5 A 115 115 0 0 0 280 165 Z" fill="#2A9D8F" stroke="white" stroke-width="2"/>
+
+  <!-- Terpene: 26/107 = 24.3%, 87.5 deg: -12.6 to 74.9 -->
+  <path d="M 380.4 119.0 A 200 200 0 0 1 435.9 387.4 L 377.5 362.2 A 115 115 0 0 0 357.8 165.5 Z" fill="#457B9D" stroke="white" stroke-width="2"/>
+
+  <!-- NRPS: 13/107 = 12.1%, 43.7 deg: 74.9 to 118.6 -->
+  <path d="M 435.9 387.4 A 200 200 0 0 1 281.6 479.2 L 280.9 384.0 A 115 115 0 0 0 377.5 362.2 Z" fill="#E63946" stroke="white" stroke-width="2"/>
+
+  <!-- Siderophore: 9/107 = 8.4%, 30.3 deg: 118.6 to 148.9 -->
+  <path d="M 281.6 479.2 A 200 200 0 0 1 157.3 447.9 L 198.9 351.5 A 115 115 0 0 0 280.9 384.0 Z" fill="#9B5DE5" stroke="white" stroke-width="2"/>
+
+  <!-- PKS: 8/107 = 7.5%, 26.9 deg: 148.9 to 175.8 -->
+  <path d="M 157.3 447.9 A 200 200 0 0 1 79.6 388.2 L 147.3 314.2 A 115 115 0 0 0 198.9 351.5 Z" fill="#F4A261" stroke="white" stroke-width="2"/>
+
+  <!-- Autoinducer: 3/107 = 2.8%, 10.1 deg: 175.8 to 185.9 -->
+  <path d="M 79.6 388.2 A 200 200 0 0 1 66.6 369.6 L 133.5 284.3 A 115 115 0 0 0 147.3 314.2 Z" fill="#F72585" stroke="white" stroke-width="2"/>
+
+  <!-- Metallophore: 3/107 = 2.8%, 10.1 deg: 185.9 to 196.0 -->
+  <path d="M 66.6 369.6 A 200 200 0 0 1 56.5 348.5 L 128.8 255.6 A 115 115 0 0 0 133.5 284.3 Z" fill="#8338EC" stroke="white" stroke-width="2"/>
+
+  <!-- Other: 22/107 = 20.6%, 74.0 deg: 196.0 to 270.0 (-90) -->
+  <path d="M 56.5 348.5 A 200 200 0 1 1 280 80 L 280 165 A 115 115 0 1 0 128.8 255.6 Z" fill="#ADB5BD" stroke="white" stroke-width="2"/>
+
+  <!-- Center hole -->
+  <circle cx="280" cy="280" r="115" fill="white"/>
+
+  <!-- Center text -->
+  <text x="280" y="270" text-anchor="middle" class="center-text">Total</text>
+  <text x="280" y="295" text-anchor="middle" class="center-text" font-size="24" font-weight="bold">107</text>
+  <text x="280" y="315" text-anchor="middle" class="center-text">BGCs</text>
+
+  <!-- Legend -->
+  <rect x="520" y="78" width="22" height="22" rx="4" fill="#2A9D8F"/>
+  <text x="550" y="95" class="legend-item">RiPP (23, 21.5%)</text>
+  <rect x="520" y="115" width="22" height="22" rx="4" fill="#457B9D"/>
+  <text x="550" y="132" class="legend-item">Terpene (26, 24.3%)</text>
+  <rect x="520" y="152" width="22" height="22" rx="4" fill="#E63946"/>
+  <text x="550" y="169" class="legend-item">NRPS (13, 12.1%)</text>
+  <rect x="520" y="189" width="22" height="22" rx="4" fill="#9B5DE5"/>
+  <text x="550" y="206" class="legend-item">Siderophore (9, 8.4%)</text>
+  <rect x="520" y="226" width="22" height="22" rx="4" fill="#F4A261"/>
+  <text x="550" y="243" class="legend-item">PKS (8, 7.5%)</text>
+  <rect x="520" y="263" width="22" height="22" rx="4" fill="#F72585"/>
+  <text x="550" y="280" class="legend-item">Autoinducer (3, 2.8%)</text>
+  <rect x="520" y="300" width="22" height="22" rx="4" fill="#8338EC"/>
+  <text x="550" y="317" class="legend-item">Metallophore (3, 2.8%)</text>
+  <rect x="520" y="337" width="22" height="22" rx="4" fill="#ADB5BD"/>
+  <text x="550" y="354" class="legend-item">Other (22, 20.6%)</text>
+
+  <!-- Notes -->
+  <text x="520" y="390" class="legend-item" font-size="10" fill="#888">Note: RiPP-like, RRE-containing, azole-</text>
+  <text x="520" y="404" class="legend-item" font-size="10" fill="#888">containing-RiPP, RaS-RiPP, lanthipeptide</text>
+  <text x="520" y="418" class="legend-item" font-size="10" fill="#888">and Other categories combined into Other</text>
+  <text x="520" y="432" class="legend-item" font-size="10" fill="#888">(threshold: 3% of total = 3.21)</text>
+
+  <text x="520" y="470" class="legend-item" font-weight="bold">9 samples analyzed</text>
+  <text x="520" y="490" class="legend-item" fill="#666">antiSMASH v8.0.4</text>
+</svg>

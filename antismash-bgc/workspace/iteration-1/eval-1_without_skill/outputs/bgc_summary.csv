@@ -1,0 +1,16 @@
+sample,contig,region_file,bgc_type,category,contig_edge,region_length_bp,original_start,original_end,antismash_version
+sample_A,k127_001,k127_001.region001.gbk,t1pks,pks,False,24000,1000,25000,8.0.4
+sample_A,k127_001,k127_001.region002.gbk,t1pks,pks,False,12000,28000,40000,8.0.4
+sample_A,k127_002,k127_002.region001.gbk,terpene-precursor,terpene,True,11500,500,12000,8.0.4
+sample_A,k127_003,k127_003.region001.gbk,ni-siderophore,siderophore,False,6000,2000,8000,8.0.4
+sample_A,k127_004,k127_004.region001.gbk,arylpolyene,other,True,12000,3000,15000,8.0.4
+sample_B,k127_101,k127_101.region001.gbk,nrps-like,nrps,False,43000,2000,45000,8.0.4
+sample_B,k127_101,k127_101.region002.gbk,bacteriocin,ripp,False,5000,60000,65000,8.0.4
+sample_B,k127_102,k127_102.region001.gbk,siderophore,siderophore,True,7000,1000,8000,8.0.4
+sample_B,k127_103,k127_103.region001.gbk,t1pks,pks,False,17000,3000,20000,8.0.4
+sample_C,k127_201,k127_201.region001.gbk,lasso peptide,ripp,False,3500,500,4000,8.0.4
+sample_C,k127_201,k127_201.region002.gbk,indole,indole,False,9000,6000,15000,8.0.4
+sample_C,k127_202,k127_202.region001.gbk,terpene,terpene,True,5800,200,6000,8.0.4
+sample_D,k127_301,k127_301.region001.gbk,transatpks,pks,False,34000,1000,35000,8.0.4
+sample_D,k127_302,k127_302.region001.gbk,lanthipeptide-class-i,ripp,False,4800,200,5000,8.0.4
+sample_E,k127_401,k127_401.region001.gbk,hserlactone,other,True,1900,100,2000,8.0.4

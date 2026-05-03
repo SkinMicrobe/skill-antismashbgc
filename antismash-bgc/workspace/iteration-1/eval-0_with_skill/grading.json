@@ -1,0 +1,36 @@
+{
+  "expectations": [
+    {
+      "text": "生成 bgc_summary.csv 文件，包含 sample、bgc_type、category、length、contig_edge 等字段",
+      "passed": false,
+      "evidence": "bgc_summary.csv not found"
+    },
+    {
+      "text": "跳过 final.contigs.gbk 文件，只解析 .region*.gbk 文件",
+      "passed": false,
+      "evidence": "bgc_summary.csv has 0 rows, no final.contigs found"
+    },
+    {
+      "text": "生成 bgc_statistics.txt 或类似统计文件",
+      "passed": false,
+      "evidence": "Found: /home/com4/.claude/skills/antismash-bgc/workspace/iteration-1/eval-0_with_skill/outputs/bgc_statistics.txt"
+    },
+    {
+      "text": "生成 bgc_type_distribution.png 和 bgc_heatmap.png 可视化图表",
+      "passed": false,
+      "evidence": "bgc_type_distribution.png: False, bgc_heatmap.png: False"
+    },
+    {
+      "text": "生成 top_bgc_candidates.csv，包含综合评分最高的 BGC 列表",
+      "passed": false,
+      "evidence": "top_bgc_candidates.csv not found"
+    }
+  ],
+  "summary": {
+    "passed": 0,
+    "failed": 5,
+    "total": 5,
+    "pass_rate": 0.0
+  },
+  "timing": {}
+}

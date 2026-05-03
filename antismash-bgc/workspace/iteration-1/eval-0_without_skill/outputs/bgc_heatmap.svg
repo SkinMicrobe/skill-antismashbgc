@@ -1,0 +1,174 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="700" font-family="DejaVu Sans,sans-serif">
+  <defs>
+    <style>
+      .htitle { font-size:16px; font-weight:bold; fill:#222; }
+      .htext { font-size:11px; fill:#333; }
+      .hnum { font-size:11px; font-weight:bold; fill:#222; }
+      .ylabel { font-size:9px; fill:#444; }
+    </style>
+  </defs>
+  <rect width="1100" height="700" fill="#fafafa"/>
+  <text x="550" y="30" text-anchor="middle" class="htitle">BGC Type Heatmap: Samples vs. BGC Categories</text>
+
+  <!-- Y axis label -->
+  <text x="250" y="355" text-anchor="middle" transform="rotate(-90,250,355)" font-size="13" fill="#555">Sample</text>
+  <!-- X axis label -->
+  <text x="680" y="590" text-anchor="middle" font-size="13" fill="#555">BGC Category</text>
+
+  <!-- Header row (8 categories sorted by total count) -->
+  <!-- Autoinducer(3), Ectoine(1), Metallophore(3), NRPS(13), Other(22), PKS(8), RiPP(23), Siderophore(9), Terpene(26) -->
+  <!-- Col widths: 80px each, starting at x=260 -->
+  <!-- Autoinducer -->
+  <rect x="260" y="50" width="80" height="30" fill="#eee" stroke="#aaa" stroke-width="0.5"/>
+  <text x="300" y="70" text-anchor="middle" class="htext">Autoinducer</text>
+  <!-- Ectoine -->
+  <rect x="340" y="50" width="80" height="30" fill="#eee" stroke="#aaa" stroke-width="0.5"/>
+  <text x="380" y="70" text-anchor="middle" class="htext">Ectoine</text>
+  <!-- Metallophore -->
+  <rect x="420" y="50" width="80" height="30" fill="#eee" stroke="#aaa" stroke-width="0.5"/>
+  <text x="460" y="70" text-anchor="middle" class="htext">Metallophore</text>
+  <!-- NRPS -->
+  <rect x="500" y="50" width="80" height="30" fill="#eee" stroke="#aaa" stroke-width="0.5"/>
+  <text x="540" y="70" text-anchor="middle" class="htext">NRPS</text>
+  <!-- Other -->
+  <rect x="580" y="50" width="80" height="30" fill="#eee" stroke="#aaa" stroke-width="0.5"/>
+  <text x="620" y="70" text-anchor="middle" class="htext">Other</text>
+  <!-- PKS -->
+  <rect x="660" y="50" width="80" height="30" fill="#eee" stroke="#aaa" stroke-width="0.5"/>
+  <text x="700" y="70" text-anchor="middle" class="htext">PKS</text>
+  <!-- RiPP -->
+  <rect x="740" y="50" width="80" height="30" fill="#eee" stroke="#aaa" stroke-width="0.5"/>
+  <text x="780" y="70" text-anchor="middle" class="htext">RiPP</text>
+  <!-- Siderophore -->
+  <rect x="820" y="50" width="80" height="30" fill="#eee" stroke="#aaa" stroke-width="0.5"/>
+  <text x="860" y="70" text-anchor="middle" class="htext">Siderophore</text>
+  <!-- Terpene -->
+  <rect x="900" y="50" width="80" height="30" fill="#eee" stroke="#aaa" stroke-width="0.5"/>
+  <text x="940" y="70" text-anchor="middle" class="htext">Terpene</text>
+
+  <!-- Color scale: 0=light, max=27=dark red-orange -->
+  <!-- YlOrRd: 0=#ffffd9, 1=#ffeda0, 2=#fed976, 3=#feb24c, 4=#fd8d3c, 5=#fc4e2a, 6=#e31a1c, 7=#bd0026 -->
+  <!-- Function: lerp(#ffffd9,#bd0026, v/max) -->
+
+  <!-- Row 1: 5974 (total=27, highest) -->
+  <text x="150" y="103" text-anchor="end" class="ylabel">5974</text>
+  <rect x="260" y="88" width="80" height="40" fill="#b30000" stroke="#ddd" stroke-width="0.5"/><text x="300" y="113" text-anchor="middle" class="hnum">3</text>
+  <rect x="340" y="88" width="80" height="40" fill="#e8e8e8" stroke="#ddd" stroke-width="0.5"/><text x="380" y="113" text-anchor="middle" class="hnum">0</text>
+  <rect x="420" y="88" width="80" height="40" fill="#fc4e2a" stroke="#ddd" stroke-width="0.5"/><text x="460" y="113" text-anchor="middle" class="hnum">2</text>
+  <rect x="500" y="88" width="80" height="40" fill="#fd8d3c" stroke="#ddd" stroke-width="0.5"/><text x="540" y="113" text-anchor="middle" class="hnum">2</text>
+  <rect x="580" y="88" width="80" height="40" fill="#e8e8e8" stroke="#ddd" stroke-width="0.5"/><text x="620" y="113" text-anchor="middle" class="hnum">0</text>
+  <rect x="660" y="88" width="80" height="40" fill="#fd8d3c" stroke="#ddd" stroke-width="0.5"/><text x="700" y="113" text-anchor="middle" class="hnum">4</text>
+  <rect x="740" y="88" width="80" height="40" fill="#fd8d3c" stroke="#ddd" stroke-width="0.5"/><text x="780" y="113" text-anchor="middle" class="hnum">6</text>
+  <rect x="820" y="88" width="80" height="40" fill="#fd8d3c" stroke="#ddd" stroke-width="0.5"/><text x="860" y="113" text-anchor="middle" class="hnum">4</text>
+  <rect x="900" y="88" width="80" height="40" fill="#e31a1c" stroke="#ddd" stroke-width="0.5"/><text x="940" y="113" text-anchor="middle" class="hnum">6</text>
+
+  <!-- Row 2: 8145 (total=25) -->
+  <text x="150" y="148" text-anchor="end" class="ylabel">8145</text>
+  <rect x="260" y="133" width="80" height="40" fill="#e8e8e8" stroke="#ddd" stroke-width="0.5"/><text x="300" y="158" text-anchor="middle" class="hnum">0</text>
+  <rect x="340" y="133" width="80" height="40" fill="#e8e8e8" stroke="#ddd" stroke-width="0.5"/><text x="380" y="158" text-anchor="middle" class="hnum">0</text>
+  <rect x="420" y="133" width="80" height="40" fill="#e8e8e8" stroke="#ddd" stroke-width="0.5"/><text x="460" y="158" text-anchor="middle" class="hnum">0</text>
+  <rect x="500" y="133" width="80" height="40" fill="#fd8d3c" stroke="#ddd" stroke-width="0.5"/><text x="540" y="158" text-anchor="middle" class="hnum">1</text>
+  <rect x="580" y="133" width="80" height="40" fill="#e8e8e8" stroke="#ddd" stroke-width="0.5"/><text x="620" y="158" text-anchor="middle" class="hnum">0</text>
+  <rect x="660" y="133" width="80" height="40" fill="#feb24c" stroke="#ddd" stroke-width="0.5"/><text x="700" y="158" text-anchor="middle" class="hnum">1</text>
+  <rect x="740" y="133" width="80" height="40" fill="#fd8d3c" stroke="#ddd" stroke-width="0.5"/><text x="780" y="158" text-anchor="middle" class="hnum">5</text>
+  <rect x="820" y="133" width="80" height="40" fill="#fd8d3c" stroke="#ddd" stroke-width="0.5"/><text x="860" y="158" text-anchor="middle" class="hnum">2</text>
+  <rect x="900" y="133" width="80" height="40" fill="#e31a1c" stroke="#ddd" stroke-width="0.5"/><text x="940" y="158" text-anchor="middle" class="hnum">9</text>
+
+  <!-- Row 3: 5849 (total=13) -->
+  <text x="150" y="193" text-anchor="end" class="ylabel">5849</text>
+  <rect x="260" y="178" width="80" height="40" fill="#e8e8e8" stroke="#ddd" stroke-width="0.5"/><text x="300" y="203" text-anchor="middle" class="hnum">0</text>
+  <rect x="340" y="178" width="80" height="40" fill="#e8e8e8" stroke="#ddd" stroke-width="0.5"/><text x="380" y="203" text-anchor="middle" class="hnum">0</text>
+  <rect x="420" y="178" width="80" height="40" fill="#feb24c" stroke="#ddd" stroke-width="0.5"/><text x="460" y="203" text-anchor="middle" class="hnum">1</text>
+  <rect x="500" y="178" width="80" height="40" fill="#fd8d3c" stroke="#ddd" stroke-width="0.5"/><text x="540" y="203" text-anchor="middle" class="hnum">2</text>
+  <rect x="580" y="178" width="80" height="40" fill="#feb24c" stroke="#ddd" stroke-width="0.5"/><text x="620" y="203" text-anchor="middle" class="hnum">3</text>
+  <rect x="660" y="178" width="80" height="40" fill="#fd8d3c" stroke="#ddd" stroke-width="0.5"/><text x="700" y="203" text-anchor="middle" class="hnum">2</text>
+  <rect x="740" y="178" width="80" height="40" fill="#feb24c" stroke="#ddd" stroke-width="0.5"/><text x="780" y="203" text-anchor="middle" class="hnum">3</text>
+  <rect x="820" y="178" width="80" height="40" fill="#fd8d3c" stroke="#ddd" stroke-width="0.5"/><text x="860" y="203" text-anchor="middle" class="hnum">2</text>
+  <rect x="900" y="178" width="80" height="40" fill="#fd8d3c" stroke="#ddd" stroke-width="0.5"/><text x="940" y="203" text-anchor="middle" class="hnum">6</text>
+
+  <!-- Row 4: 8044 (total=14) -->
+  <text x="150" y="238" text-anchor="end" class="ylabel">8044</text>
+  <rect x="260" y="223" width="80" height="40" fill="#e8e8e8" stroke="#ddd" stroke-width="0.5"/><text x="300" y="248" text-anchor="middle" class="hnum">0</text>
+  <rect x="340" y="223" width="80" height="40" fill="#fed976" stroke="#ddd" stroke-width="0.5"/><text x="380" y="248" text-anchor="middle" class="hnum">1</text>
+  <rect x="420" y="223" width="80" height="40" fill="#e8e8e8" stroke="#ddd" stroke-width="0.5"/><text x="460" y="248" text-anchor="middle" class="hnum">0</text>
+  <rect x="500" y="223" width="80" height="40" fill="#feb24c" stroke="#ddd" stroke-width="0.5"/><text x="540" y="248" text-anchor="middle" class="hnum">1</text>
+  <rect x="580" y="223" width="80" height="40" fill="#fd8d3c" stroke="#ddd" stroke-width="0.5"/><text x="620" y="248" text-anchor="middle" class="hnum">5</text>
+  <rect x="660" y="223" width="80" height="40" fill="#e8e8e8" stroke="#ddd" stroke-width="0.5"/><text x="700" y="248" text-anchor="middle" class="hnum">0</text>
+  <rect x="740" y="223" width="80" height="40" fill="#fd8d3c" stroke="#ddd" stroke-width="0.5"/><text x="780" y="248" text-anchor="middle" class="hnum">7</text>
+  <rect x="820" y="223" width="80" height="40" fill="#feb24c" stroke="#ddd" stroke-width="0.5"/><text x="860" y="248" text-anchor="middle" class="hnum">1</text>
+  <rect x="900" y="223" width="80" height="40" fill="#fd8d3c" stroke="#ddd" stroke-width="0.5"/><text x="940" y="248" text-anchor="middle" class="hnum">4</text>
+
+  <!-- Row 5: 5912 (total=10) -->
+  <text x="150" y="283" text-anchor="end" class="ylabel">5912</text>
+  <rect x="260" y="268" width="80" height="40" fill="#e8e8e8" stroke="#ddd" stroke-width="0.5"/><text x="300" y="293" text-anchor="middle" class="hnum">0</text>
+  <rect x="340" y="268" width="80" height="40" fill="#e8e8e8" stroke="#ddd" stroke-width="0.5"/><text x="380" y="293" text-anchor="middle" class="hnum">0</text>
+  <rect x="420" y="268" width="80" height="40" fill="#e8e8e8" stroke="#ddd" stroke-width="0.5"/><text x="460" y="293" text-anchor="middle" class="hnum">0</text>
+  <rect x="500" y="268" width="80" height="40" fill="#fd8d3c" stroke="#ddd" stroke-width="0.5"/><text x="540" y="293" text-anchor="middle" class="hnum">4</text>
+  <rect x="580" y="268" width="80" height="40" fill="#feb24c" stroke="#ddd" stroke-width="0.5"/><text x="620" y="293" text-anchor="middle" class="hnum">3</text>
+  <rect x="660" y="268" width="80" height="40" fill="#feb24c" stroke="#ddd" stroke-width="0.5"/><text x="700" y="293" text-anchor="middle" class="hnum">1</text>
+  <rect x="740" y="268" width="80" height="40" fill="#feb24c" stroke="#ddd" stroke-width="0.5"/><text x="780" y="293" text-anchor="middle" class="hnum">2</text>
+  <rect x="820" y="268" width="80" height="40" fill="#e8e8e8" stroke="#ddd" stroke-width="0.5"/><text x="860" y="293" text-anchor="middle" class="hnum">0</text>
+  <rect x="900" y="268" width="80" height="40" fill="#fd8d3c" stroke="#ddd" stroke-width="0.5"/><text x="940" y="293" text-anchor="middle" class="hnum">4</text>
+
+  <!-- Row 6: 8105 (total=8) -->
+  <text x="150" y="328" text-anchor="end" class="ylabel">8105</text>
+  <rect x="260" y="313" width="80" height="40" fill="#e8e8e8" stroke="#ddd" stroke-width="0.5"/><text x="300" y="338" text-anchor="middle" class="hnum">0</text>
+  <rect x="340" y="313" width="80" height="40" fill="#e8e8e8" stroke="#ddd" stroke-width="0.5"/><text x="380" y="338" text-anchor="middle" class="hnum">0</text>
+  <rect x="420" y="313" width="80" height="40" fill="#e8e8e8" stroke="#ddd" stroke-width="0.5"/><text x="460" y="338" text-anchor="middle" class="hnum">0</text>
+  <rect x="500" y="313" width="80" height="40" fill="#e8e8e8" stroke="#ddd" stroke-width="0.5"/><text x="540" y="338" text-anchor="middle" class="hnum">0</text>
+  <rect x="580" y="313" width="80" height="40" fill="#fd8d3c" stroke="#ddd" stroke-width="0.5"/><text x="620" y="338" text-anchor="middle" class="hnum">6</text>
+  <rect x="660" y="313" width="80" height="40" fill="#e8e8e8" stroke="#ddd" stroke-width="0.5"/><text x="700" y="338" text-anchor="middle" class="hnum">0</text>
+  <rect x="740" y="313" width="80" height="40" fill="#fd8d3c" stroke="#ddd" stroke-width="0.5"/><text x="780" y="338" text-anchor="middle" class="hnum">6</text>
+  <rect x="820" y="313" width="80" height="40" fill="#e8e8e8" stroke="#ddd" stroke-width="0.5"/><text x="860" y="338" text-anchor="middle" class="hnum">0</text>
+  <rect x="900" y="313" width="80" height="40" fill="#feb24c" stroke="#ddd" stroke-width="0.5"/><text x="940" y="338" text-anchor="middle" class="hnum">2</text>
+
+  <!-- Row 7: 5830 (total=5) -->
+  <text x="150" y="373" text-anchor="end" class="ylabel">5830</text>
+  <rect x="260" y="358" width="80" height="40" fill="#e8e8e8" stroke="#ddd" stroke-width="0.5"/><text x="300" y="383" text-anchor="middle" class="hnum">0</text>
+  <rect x="340" y="358" width="80" height="40" fill="#e8e8e8" stroke="#ddd" stroke-width="0.5"/><text x="380" y="383" text-anchor="middle" class="hnum">0</text>
+  <rect x="420" y="358" width="80" height="40" fill="#e8e8e8" stroke="#ddd" stroke-width="0.5"/><text x="460" y="383" text-anchor="middle" class="hnum">0</text>
+  <rect x="500" y="358" width="80" height="40" fill="#feb24c" stroke="#ddd" stroke-width="0.5"/><text x="540" y="383" text-anchor="middle" class="hnum">1</text>
+  <rect x="580" y="358" width="80" height="40" fill="#feb24c" stroke="#ddd" stroke-width="0.5"/><text x="620" y="383" text-anchor="middle" class="hnum">2</text>
+  <rect x="660" y="358" width="80" height="40" fill="#feb24c" stroke="#ddd" stroke-width="0.5"/><text x="700" y="383" text-anchor="middle" class="hnum">1</text>
+  <rect x="740" y="358" width="80" height="40" fill="#feb24c" stroke="#ddd" stroke-width="0.5"/><text x="780" y="383" text-anchor="middle" class="hnum">2</text>
+  <rect x="820" y="358" width="80" height="40" fill="#e8e8e8" stroke="#ddd" stroke-width="0.5"/><text x="860" y="383" text-anchor="middle" class="hnum">0</text>
+  <rect x="900" y="358" width="80" height="40" fill="#fd8d3c" stroke="#ddd" stroke-width="0.5"/><text x="940" y="383" text-anchor="middle" class="hnum">2</text>
+
+  <!-- Row 8: 5051 (total=4) -->
+  <text x="150" y="418" text-anchor="end" class="ylabel">5051</text>
+  <rect x="260" y="403" width="80" height="40" fill="#e8e8e8" stroke="#ddd" stroke-width="0.5"/><text x="300" y="428" text-anchor="middle" class="hnum">0</text>
+  <rect x="340" y="403" width="80" height="40" fill="#e8e8e8" stroke="#ddd" stroke-width="0.5"/><text x="380" y="428" text-anchor="middle" class="hnum">0</text>
+  <rect x="420" y="403" width="80" height="40" fill="#e8e8e8" stroke="#ddd" stroke-width="0.5"/><text x="460" y="428" text-anchor="middle" class="hnum">0</text>
+  <rect x="500" y="403" width="80" height="40" fill="#fed976" stroke="#ddd" stroke-width="0.5"/><text x="540" y="428" text-anchor="middle" class="hnum">1</text>
+  <rect x="580" y="403" width="80" height="40" fill="#e8e8e8" stroke="#ddd" stroke-width="0.5"/><text x="620" y="428" text-anchor="middle" class="hnum">0</text>
+  <rect x="660" y="403" width="80" height="40" fill="#e8e8e8" stroke="#ddd" stroke-width="0.5"/><text x="700" y="428" text-anchor="middle" class="hnum">0</text>
+  <rect x="740" y="403" width="80" height="40" fill="#feb24c" stroke="#ddd" stroke-width="0.5"/><text x="780" y="428" text-anchor="middle" class="hnum">1</text>
+  <rect x="820" y="403" width="80" height="40" fill="#e8e8e8" stroke="#ddd" stroke-width="0.5"/><text x="860" y="428" text-anchor="middle" class="hnum">0</text>
+  <rect x="900" y="403" width="80" height="40" fill="#fd8d3c" stroke="#ddd" stroke-width="0.5"/><text x="940" y="428" text-anchor="middle" class="hnum">2</text>
+
+  <!-- Row 9: 5064 (total=1) -->
+  <text x="150" y="463" text-anchor="end" class="ylabel">5064</text>
+  <rect x="260" y="448" width="80" height="40" fill="#e8e8e8" stroke="#ddd" stroke-width="0.5"/><text x="300" y="473" text-anchor="middle" class="hnum">0</text>
+  <rect x="340" y="448" width="80" height="40" fill="#e8e8e8" stroke="#ddd" stroke-width="0.5"/><text x="380" y="473" text-anchor="middle" class="hnum">0</text>
+  <rect x="420" y="448" width="80" height="40" fill="#e8e8e8" stroke="#ddd" stroke-width="0.5"/><text x="460" y="473" text-anchor="middle" class="hnum">0</text>
+  <rect x="500" y="448" width="80" height="40" fill="#e8e8e8" stroke="#ddd" stroke-width="0.5"/><text x="540" y="473" text-anchor="middle" class="hnum">0</text>
+  <rect x="580" y="448" width="80" height="40" fill="#e8e8e8" stroke="#ddd" stroke-width="0.5"/><text x="620" y="473" text-anchor="middle" class="hnum">0</text>
+  <rect x="660" y="448" width="80" height="40" fill="#e8e8e8" stroke="#ddd" stroke-width="0.5"/><text x="700" y="473" text-anchor="middle" class="hnum">0</text>
+  <rect x="740" y="448" width="80" height="40" fill="#e8e8e8" stroke="#ddd" stroke-width="0.5"/><text x="780" y="473" text-anchor="middle" class="hnum">0</text>
+  <rect x="820" y="448" width="80" height="40" fill="#e8e8e8" stroke="#ddd" stroke-width="0.5"/><text x="860" y="473" text-anchor="middle" class="hnum">0</text>
+  <rect x="900" y="448" width="80" height="40" fill="#fed976" stroke="#ddd" stroke-width="0.5"/><text x="940" y="473" text-anchor="middle" class="hnum">1</text>
+
+  <!-- Color scale legend -->
+  <text x="260" y="520" class="htext" font-size="11">0</text>
+  <rect x="280" y="510" width="30" height="15" fill="#e8e8e8" stroke="#aaa" stroke-width="0.5"/>
+  <rect x="312" y="510" width="30" height="15" fill="#ffeda0" stroke="#aaa" stroke-width="0.5"/>
+  <rect x="344" y="510" width="30" height="15" fill="#fed976" stroke="#aaa" stroke-width="0.5"/>
+  <rect x="376" y="510" width="30" height="15" fill="#feb24c" stroke="#aaa" stroke-width="0.5"/>
+  <rect x="408" y="510" width="30" height="15" fill="#fd8d3c" stroke="#aaa" stroke-width="0.5"/>
+  <rect x="440" y="510" width="30" height="15" fill="#fc4e2a" stroke="#aaa" stroke-width="0.5"/>
+  <rect x="472" y="510" width="30" height="15" fill="#e31a1c" stroke="#aaa" stroke-width="0.5"/>
+  <rect x="504" y="510" width="30" height="15" fill="#b30000" stroke="#aaa" stroke-width="0.5"/>
+  <text x="537" y="520" class="htext" font-size="11">27</text>
+  <text x="575" y="520" class="htext" font-size="10" fill="#666">BGC Count</text>
+</svg>

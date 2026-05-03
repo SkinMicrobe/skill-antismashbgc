@@ -1,0 +1,32 @@
+{
+  "eval_id": 0,
+  "eval_name": "full_pipeline_real_data",
+  "prompt": "我对10个细菌样本运行了antiSMASH，结果保存在 /mnt/cephfs/s2z2/SProject/02-meta/13-metabolism/claude/data/3-antismash 目录下。每个样本有一个文件夹，里面有 .region*.gbk 文件（还有一些 final.contigs.gbk 不需要管）。请帮我分析这些 BGC 结果：解析所有 region 文件，生成 BGC 汇总表，统计不同类型的分布，找出最值得关注的高价值基因簇，最后画柱状图和热图。",
+  "assertions": [
+    {
+      "text": "生成 bgc_summary.csv 文件，包含 sample、bgc_type、category、length、contig_edge 等字段",
+      "passed": null,
+      "evidence": ""
+    },
+    {
+      "text": "跳过 final.contigs.gbk 文件，只解析 .region*.gbk 文件",
+      "passed": null,
+      "evidence": ""
+    },
+    {
+      "text": "生成 bgc_statistics.txt 或类似统计文件",
+      "passed": null,
+      "evidence": ""
+    },
+    {
+      "text": "生成 bgc_type_distribution.png 和 bgc_heatmap.png 可视化图表",
+      "passed": null,
+      "evidence": ""
+    },
+    {
+      "text": "生成 top_bgc_candidates.csv，包含综合评分最高的 BGC 列表",
+      "passed": null,
+      "evidence": ""
+    }
+  ]
+}
