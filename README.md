@@ -26,34 +26,33 @@ skill-antismashbgc/
 ├── test_data/             # Sample datasets for quick testing
 ├── workspace/             # Default output directory for generated results
 └── SKILL.md               # Claude Skill definition and system prompts
-
-⚙️ Installation
-Clone the repository and install the required dependencies:
-
-Bash
-git clone [https://github.com/SkinMicrobe/skill-antismashbgc.git](https://github.com/SkinMicrobe/skill-antismashbgc.git)
+```
+## 📂 Installation
+```text
+git clone https://github.com/SkinMicrobe/skill-antismashbgc.git
 cd skill-antismashbgc
 
 # Install Python dependencies
 pip install biopython pandas numpy matplotlib seaborn
-🚀 Quick Start
+```
+
+## 🚀 Quick Start
 This tool can be used directly via the Command Line Interface (CLI) or integrated as a Claude Skill.
 
 Step 1: Parse antiSMASH Outputs
 Extract BGC data into a structured summary table. The input directory can contain multiple sub-folders for different samples.
-
+```text
 Bash
 python3 scripts/parse_antismash.py /path/to/antismash_output_dir -o workspace/bgc_summary.csv -v
 Outputs a 9-column CSV including sample, contig, bgc_type, category, start, end, length, and contig_edge status.
+```
 
-
-
-🤖 Using as a Claude Skill
+## 🤖 Using as a Claude Skill
 This repository includes a SKILL.md file designed for Claude Desktop integration. When configured, Claude can autonomously trigger this pipeline whenever you provide an antiSMASH output directory and ask questions like:
 
 "Please parse this antiSMASH result folder, summarize the gene cluster distribution, and find the most promising complete NRPS candidates."
 
-⚠️ Notes on antiSMASH 6+ Compatibility
+## ⚠️ Notes on antiSMASH 6+ Compatibility
 The parser actively targets protocluster features for precise boundaries but falls back to region or cluster features when necessary.
 
 Edge detection relies on the /contig_edge qualifier.
